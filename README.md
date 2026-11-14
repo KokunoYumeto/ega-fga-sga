@@ -22,8 +22,8 @@ GitHub Pages (`.github/workflows/pages.yml`).
 ## How the editions were made
 
 The French texts are AI-transcribed from the original printings. The translations are AI-translated, mostly by
-OpenAI Codex models (GPT-5.6 Sol, GPT-6.1 Sol), whose work GPT-6 Astra (OpenAI Codex) checked, corrected and
-assembled; parts of the English EGA and the November 2026 revision of the English SGA 3 are by Claude Opus 5.5
+OpenAI Codex models (GPT-5.6 Sol (effort not recorded), GPT-6.1 Sol (effort not recorded)), whose work GPT-6 Astra (OpenAI Codex, effort not recorded) checked, corrected and
+assembled; parts of the English EGA and the November 2026 revision of the English SGA 3 are by Claude Opus 5.5 (effort not recorded)
 (Anthropic). Some translations used earlier human translations and typesetting
 as references; each repository names the models, the source texts and the human contributions it used.
 
