@@ -17,7 +17,7 @@ SGA 3 pages credit and link the edition by Philippe Gille and Patrick Polo. Each
 between the numbered statements and a search; machine-readable indexes of the statements and references (CSV and
 JSON) are linked from the home page. Volumes and languages not yet on the website have pages that say so and link to
 the editions that exist. The website is built from the editions' sources and published from this repository with
-GitHub Pages (`.github/workflows/pages.yml`). It was rebuilt on 28 November 2026 from the current sources of every edition (the French SGA from [sga-fr](https://github.com/KokunoYumeto/sga-fr)): the French SGA 5 and SGA 6 now as checked page by page against the printed volumes, the French FGA as read in full against the scans on 18–19 November 2026, and the status line of each page names the models that made and checked its text, each with its effort setting.
+GitHub Pages (`.github/workflows/pages.yml`). It was rebuilt on 28 November 2026 from the current sources of every edition (the French SGA from [sga-fr](https://github.com/KokunoYumeto/sga-fr)): the French SGA 5 and SGA 6 now as checked page by page against the printed volumes, the French FGA as read in full against the scans on 18–19 November 2026, and the status line of each page names the models that made and checked its text, each with its effort setting. The same day the French EGA IV joined it, first to third parts (chapter 0, §§ 14–23, and chapter IV, §§ 1–15), from the edition checked page by page against the printed volumes on 1–5 November 2026 ([ega-fr](https://github.com/KokunoYumeto/ega-fr)), each statement at its printed number.
 
 ## How the editions were made
 
