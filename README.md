@@ -38,7 +38,7 @@ PDF is.
 
 **What a page gives.**
 
-- Every numbered statement, formula and section has an address. The box "Go to a reference", and links of the form
+- Every numbered statement, formula and section has an address. The box at the top of each page ("Go to: EGA IV 17.5.1, SGA 7 IX 3.5…"), and links of the form
   [`https://kokunoyumeto.github.io/ega-fga-sga/r/?SGA+1+X+2.9`](https://kokunoyumeto.github.io/ega-fga-sga/r/?SGA+1+X+2.9), open it.
 - References in the text are links; 95 % of those inside the site land on the statement itself.
 - The printed page numbers are in the margin. In the archive's texts each page mark opens its scan in the university's viewer; in Deligne's Hodge III and Weil papers, the article on Numdam.
