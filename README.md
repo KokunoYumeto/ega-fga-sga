@@ -15,7 +15,7 @@ PDF is.
 | Work | On the site in | |
 |---|---|---|
 | EGA, chapters 0–IV, with the three lists of errata | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/ega/) · [English](https://kokunoyumeto.github.io/ega-fga-sga/en/ega/) · [Spanish](https://kokunoyumeto.github.io/ega-fga-sga/es/ega/) · [Brazilian Portuguese](https://kokunoyumeto.github.io/ega-fga-sga/pt-br/ega/) | 72 sections |
-| FGA | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/fga/) · [English](https://kokunoyumeto.github.io/ega-fga-sga/en/fga/) · [Spanish](https://kokunoyumeto.github.io/ega-fga-sga/es/fga/) | the eight exposés and the comments |
+| FGA | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/fga/) · [English](https://kokunoyumeto.github.io/ega-fga-sga/en/fga/) · [Spanish](https://kokunoyumeto.github.io/ega-fga-sga/es/fga/) | the eight exposés with their errata and the 1962 comments, in the corrected edition of 2 December 2026 |
 | SGA 1 | [English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga1/) · [Spanish](https://kokunoyumeto.github.io/ega-fga-sga/es/sga1/) |  |
 | SGA 2 | [English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga2/) |  |
 | SGA 3 | [English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga3/) · [Spanish](https://kokunoyumeto.github.io/ega-fga-sga/es/sga3/) | the text of the 1970 printing |
