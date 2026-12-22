@@ -65,8 +65,8 @@ assembled; parts of the English EGA and the November 2026 revision of the Englis
 (Anthropic). Some translations used earlier human translations and typesetting
 as references; each repository names the models, the source texts and the human contributions it used.
 
-Errors may remain in every edition. The French EGA is being checked page by page against the printed volumes, and
-its corrections are being carried into the English translation.
+Errors may remain in every edition. The French EGA was checked page by page against the printed volumes in November
+2026, and its corrections have been carried into the English and Spanish translations.
 
 ## EGA: *Éléments de géométrie algébrique*
 
