@@ -34,7 +34,7 @@ PDF is.
 | Grothendieck, *Esquisse d'un programme* | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/esquisse/) · [English](https://kokunoyumeto.github.io/ega-fga-sga/en/esquisse/) |  |
 | Grothendieck, *Nouveau EGA V* | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/ega5/) · [English](https://kokunoyumeto.github.io/ega-fga-sga/en/ega5/) | cote 25 |
 | Grothendieck, *Pursuing Stacks* | [English](https://kokunoyumeto.github.io/ega-fga-sga/en/pursuing-stacks/) | the typescript is in English |
-| Manuscripts of the Montpellier archive | [French](https://kokunoyumeto.github.io/ega-fga-sga/fr/mpl/) | 27 cotes transcribed, and the [table of all 178](https://kokunoyumeto.github.io/ega-fga-sga/en/mpl/) |
+| Manuscripts of the Montpellier archive | [English](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/) · [French](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/) | all 178 cotes across 8 books ([Edition 17 PDFs](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-17)), with the [178-cote catalogue](https://kokunoyumeto.github.io/ega-fga-sga/en/archive/) |
 
 **What a page gives.**
 
